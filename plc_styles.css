@@ -1,0 +1,329 @@
+/* PLC Programming Guide - Styles */
+/* This CSS file can be linked to the main HTML file for better organization */
+
+:root {
+    --primary-500: #0095FF;
+    --primary-glow: rgba(0, 149, 255, 0.3);
+    --bg-page: #000000;
+    --bg-surface: #111111;
+    --bg-chrome: #171717;
+    --text-primary: #F4F4F5;
+    --text-secondary: #A1A1AA;
+    --border-default: #27272A;
+    --semantic-green: #4ADE80;
+    --semantic-amber: #FBBF24;
+    --semantic-red: #F87171;
+    
+    --space-xs: 8px;
+    --space-sm: 12px;
+    --space-md: 16px;
+    --space-lg: 24px;
+    --space-xl: 32px;
+    --space-xxl: 48px;
+}
+
+/* Enhanced Code Block Styles */
+.code-enhanced {
+    background: linear-gradient(135deg, #0A0A0A 0%, #1A1A1A 100%);
+    border: 1px solid var(--border-default);
+    border-radius: 12px;
+    margin: var(--space-md) 0;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.code-header-enhanced {
+    background: linear-gradient(135deg, var(--bg-chrome) 0%, #2A2A2A 100%);
+    padding: var(--space-sm) var(--space-md);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--border-default);
+}
+
+.code-language-enhanced {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--primary-500);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.copy-btn-enhanced {
+    background: linear-gradient(135deg, var(--bg-surface) 0%, var(--bg-chrome) 100%);
+    border: 1px solid var(--border-default);
+    color: var(--text-secondary);
+    cursor: pointer;
+    padding: var(--space-xs) var(--space-sm);
+    border-radius: 6px;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    gap: var(--space-xs);
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.copy-btn-enhanced:hover {
+    background: var(--primary-500);
+    color: white;
+    border-color: var(--primary-500);
+    transform: translateY(-1px);
+}
+
+/* Enhanced Content Cards */
+.content-card-enhanced {
+    background: linear-gradient(135deg, var(--bg-surface) 0%, #1A1A1A 100%);
+    border: 1px solid var(--border-default);
+    border-radius: 12px;
+    padding: var(--space-md);
+    margin-bottom: var(--space-md);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.content-card-enhanced::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--primary-500), var(--primary-glow));
+    transform: scaleX(0);
+    transition: transform 0.3s ease;
+}
+
+.content-card-enhanced:hover::before {
+    transform: scaleX(1);
+}
+
+.content-card-enhanced:hover {
+    background: linear-gradient(135deg, var(--bg-chrome) 0%, #2A2A2A 100%);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(0, 149, 255, 0.2);
+    border-color: var(--primary-500);
+}
+
+/* Progress Indicator */
+.progress-indicator {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--primary-500), var(--primary-glow));
+    z-index: 1001;
+    transition: width 0.3s ease;
+}
+
+/* Table Enhancements */
+.data-table-enhanced {
+    width: 100%;
+    border-collapse: collapse;
+    margin: var(--space-md) 0;
+    background: linear-gradient(135deg, var(--bg-surface) 0%, #1A1A1A 100%);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.data-table-enhanced th,
+.data-table-enhanced td {
+    padding: var(--space-md);
+    text-align: left;
+    border-bottom: 1px solid var(--border-default);
+}
+
+.data-table-enhanced th {
+    background: linear-gradient(135deg, var(--bg-chrome) 0%, #2A2A2A 100%);
+    font-weight: 600;
+    color: var(--text-primary);
+    text-transform: uppercase;
+    font-size: 13px;
+    letter-spacing: 0.5px;
+}
+
+.data-table-enhanced tr:hover {
+    background-color: rgba(0, 149, 255, 0.1);
+}
+
+/* Enhanced Alert Boxes */
+.alert-enhanced {
+    padding: var(--space-md);
+    border-radius: 12px;
+    margin: var(--space-md) 0;
+    border-left: 4px solid;
+    position: relative;
+    overflow: hidden;
+}
+
+.alert-enhanced::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    opacity: 0.1;
+    z-index: -1;
+}
+
+.alert-info-enhanced {
+    background: linear-gradient(135deg, rgba(0, 149, 255, 0.1) 0%, rgba(0, 149, 255, 0.05) 100%);
+    border-color: var(--primary-500);
+}
+
+.alert-warning-enhanced {
+    background: linear-gradient(135deg, rgba(251, 191, 36, 0.1) 0%, rgba(251, 191, 36, 0.05) 100%);
+    border-color: var(--semantic-amber);
+}
+
+.alert-success-enhanced {
+    background: linear-gradient(135deg, rgba(74, 222, 128, 0.1) 0%, rgba(74, 222, 128, 0.05) 100%);
+    border-color: var(--semantic-green);
+}
+
+/* Floating Action Button */
+.fab {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    width: 56px;
+    height: 56px;
+    background: linear-gradient(135deg, var(--primary-500) 0%, #007ACC 100%);
+    border: none;
+    border-radius: 50%;
+    color: white;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 12px rgba(0, 149, 255, 0.4);
+    transition: all 0.3s ease;
+    z-index: 1000;
+}
+
+.fab:hover {
+    transform: scale(1.1);
+    box-shadow: 0 6px 20px rgba(0, 149, 255, 0.6);
+}
+
+/* Enhanced Navigation */
+.navbar-enhanced {
+    position: sticky;
+    top: 0;
+    height: 64px;
+    background: linear-gradient(135deg, var(--bg-chrome) 0%, #2A2A2A 100%);
+    border-bottom: 1px solid var(--border-default);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 var(--space-lg);
+    z-index: 100;
+    backdrop-filter: blur(10px);
+}
+
+.navbar-icon-enhanced {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    position: relative;
+}
+
+.navbar-icon-enhanced:hover {
+    background: linear-gradient(135deg, var(--bg-surface) 0%, var(--primary-500) 100%);
+    color: white;
+    transform: scale(1.05);
+}
+
+/* Loading Animation */
+.loading-spinner {
+    border: 3px solid var(--border-default);
+    border-top: 3px solid var(--primary-500);
+    border-radius: 50%;
+    width: 24px;
+    height: 24px;
+    animation: spin 1s linear infinite;
+    margin: 0 auto;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Smooth Animations */
+.fade-in {
+    animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.slide-in-left {
+    animation: slideInLeft 0.3s ease-out;
+}
+
+@keyframes slideInLeft {
+    from { transform: translateX(-100%); }
+    to { transform: translateX(0); }
+}
+
+/* Enhanced Mobile Responsiveness */
+@media (max-width: 480px) {
+    .container {
+        padding: 0 var(--space-sm);
+    }
+    
+    .content-card-enhanced {
+        padding: var(--space-sm);
+    }
+    
+    .code-header-enhanced {
+        flex-direction: column;
+        gap: var(--space-xs);
+        align-items: flex-start;
+    }
+    
+    .data-table-enhanced th,
+    .data-table-enhanced td {
+        padding: var(--space-sm);
+        font-size: 14px;
+    }
+}
+
+/* Dark Mode Enhancements for OLED */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg-page: #000000;
+        --bg-surface: #0D0D0D;
+        --bg-chrome: #141414;
+    }
+}
+
+/* High Contrast Mode Support */
+@media (prefers-contrast: high) {
+    :root {
+        --text-primary: #FFFFFF;
+        --text-secondary: #CCCCCC;
+        --border-default: #444444;
+    }
+}
+
+/* Reduced Motion Support */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
